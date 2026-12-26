@@ -3,11 +3,13 @@ return {
     "stevearc/conform.nvim",
     opts = {
       format_on_save = {
-        lsp_fallback = false,
+        timeout_ms = 500,
+        lsp_format = "fallback",
       },
 
       formatters_by_ft = {
         solidity = { "forge_fmt" },
+        rust = { "rustfmt" },
       },
 
       formatters = {

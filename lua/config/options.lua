@@ -11,3 +11,7 @@ vim.opt.relativenumber = true
 vim.g.root_spec = {
   { ".git", "foundry.toml", "package.json" },
 }
+vim.opt.expandtab = true
+vim.opt.shiftwidth = 2
+vim.opt.tabstop = 2
+vim.opt.softtabstop = 2
