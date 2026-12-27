@@ -15,7 +15,6 @@ vim.api.nvim_create_autocmd("LspAttach", {
   end,
 })
 
-
 vim.api.nvim_create_autocmd("BufEnter", {
   pattern = "*.sol",
   callback = function()
@@ -37,7 +36,6 @@ vim.api.nvim_create_autocmd("BufEnter", {
 --    })
 --  end,
 -- })
-
 
 -- vim.api.nvim_create_autocmd("FileType", {
 --  pattern = "solidity",
